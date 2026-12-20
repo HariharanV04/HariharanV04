@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Forge: interactive 3D LLM architecture visualizer">
+<title>Forge: interactive 3D LLM architecture visualizer</title>
+<style>
+.mono{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;}
+.sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+.label{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;font-size:12px;letter-spacing:3px;fill:#8d929c;}
+.tag{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;font-size:12px;letter-spacing:3px;fill:#ec8b27;}
+@keyframes draw{to{stroke-dashoffset:0;}}
+@keyframes fadein{from{opacity:0;}to{opacity:1;}}
+@keyframes pulse{0%,100%{opacity:.25;}50%{opacity:1;}}
+@keyframes march{to{stroke-dashoffset:-16;}}
+@keyframes blink{0%,49%{opacity:1;}50%,100%{opacity:0;}}
+.draw{animation:draw 1.6s ease-out .2s forwards;}
+.fade{opacity:0;animation:fadein .8s ease-out forwards;}
+.pulse{animation:pulse 2.6s ease-in-out infinite;}
+.flow{stroke-dasharray:4 4;animation:march 1s linear infinite;}
+.blink{animation:blink 1.1s steps(1) infinite;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;}
+  .draw{stroke-dashoffset:0 !important;}
+  .fade{opacity:1 !important;}
+  .motion{display:none;}
+}
+</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1c212b"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="358" rx="14" fill="#080a0e" stroke="#2b313d"/>
+<rect x="1" y="1" width="1198" height="358" rx="14" fill="url(#dots)"/>
+<text x="48" y="62" class="tag">FEATURED · 02 · LIVE</text>
+<text x="46" y="112" class="sans" font-size="42" fill="#ece9e2" font-weight="700" letter-spacing="-0.5">Forge</text>
+<text x="48" y="148" class="sans" font-size="17" fill="#8d929c">Type a Hugging Face model id, get its</text>
+<text x="48" y="173" class="sans" font-size="17" fill="#8d929c">architecture as an interactive 3D model.</text>
+<text x="48" y="210" class="mono" font-size="13" fill="#ec8b27">▸</text>
+<text x="68" y="210" class="mono" font-size="13" fill="#ece9e2">reads config.json, builds the stack in three.js</text>
+<text x="48" y="233" class="mono" font-size="13" fill="#ec8b27">▸</text>
+<text x="68" y="233" class="mono" font-size="13" fill="#ece9e2">MoE, MLA, DeltaNet, encoder-decoder, engram</text>
+<text x="48" y="256" class="mono" font-size="13" fill="#ec8b27">▸</text>
+<text x="68" y="256" class="mono" font-size="13" fill="#ece9e2">hand-written explainer for every block type</text>
+<rect x="48" y="302" width="83.6" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="61" y="319.7" class="mono" font-size="12" fill="#ece9e2">three.js</text>
+<rect x="139.6" y="302" width="98" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="152.6" y="319.7" class="mono" font-size="12" fill="#ece9e2">TypeScript</text>
+<rect x="245.6" y="302" width="76.4" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="258.6" y="319.7" class="mono" font-size="12" fill="#ece9e2">Workers</text>
+<rect x="600" y="28" width="572" height="304" rx="10" fill="#0d1016" stroke="#1c212b"/>
+<text x="624" y="58" class="label">FIG. 3  ·  CONFIG.JSON → 3D</text>
+<rect x="624" y="74" width="300" height="34" rx="7" fill="#080a0e" stroke="#2b313d"/>
+<text x="638" y="96" class="mono" font-size="13" fill="#ece9e2">Qwen/Qwen3-0.6B</text>
+<rect class="blink" x="758" y="84" width="8" height="15" fill="#ec8b27"/>
+<rect x="932" y="74" width="78" height="34" rx="7" fill="#3b2410" stroke="#ec8b27"/>
+<text x="971" y="96" class="mono" font-size="12" fill="#f7b469" font-weight="700" text-anchor="middle" letter-spacing="2">BUILD</text>
+<path d="M660 132 L880 132 L916.0 114.0 L696.0 114.0 Z" fill="#1a1f29" stroke="#2b313d"/><path d="M880 132 L916.0 114.0 L916.0 128.0 L880 146 Z" fill="#11151c" stroke="#2b313d"/><rect x="660" y="132" width="220" height="14" fill="#151a22" stroke="#2b313d"/>
+<text x="670" y="142" class="mono" font-size="11" fill="#8d929c">lm head</text>
+<path d="M660 160 L880 160 L916.0 142.0 L696.0 142.0 Z" fill="#1a1f29" stroke="#2b313d"/><path d="M880 160 L916.0 142.0 L916.0 160.0 L880 178 Z" fill="#11151c" stroke="#2b313d"/><rect x="660" y="160" width="220" height="18" fill="#151a22" stroke="#2b313d"/>
+<text x="670" y="174" class="mono" font-size="11" fill="#8d929c">block × 28</text>
+<path d="M660 192 L880 192 L916.0 174.0 L696.0 174.0 Z" fill="#1a1f29" stroke="#2b313d"/><path d="M880 192 L916.0 174.0 L916.0 192.0 L880 210 Z" fill="#11151c" stroke="#2b313d"/><rect x="660" y="192" width="220" height="18" fill="#151a22" stroke="#2b313d"/>
+<text x="670" y="206" class="mono" font-size="11" fill="#8d929c">block</text>
+<path d="M660 224 L880 224 L916.0 206.0 L696.0 206.0 Z" fill="#4a2d12" stroke="#ec8b27"/><path d="M880 224 L916.0 206.0 L916.0 224.0 L880 242 Z" fill="#2f1d0c" stroke="#ec8b27"/><rect x="660" y="224" width="220" height="18" fill="#3b2410" stroke="#ec8b27"/>
+<text x="670" y="238" class="mono" font-size="11" fill="#f7b469">block</text>
+<path d="M660 268 L880 268 L916.0 250.0 L696.0 250.0 Z" fill="#1a1f29" stroke="#2b313d"/><path d="M880 268 L916.0 250.0 L916.0 264.0 L880 282 Z" fill="#11151c" stroke="#2b313d"/><rect x="660" y="268" width="220" height="14" fill="#151a22" stroke="#2b313d"/>
+<text x="670" y="278" class="mono" font-size="11" fill="#8d929c">embedding</text>
+<path class="flow" d="M910 300 V138" stroke="#ec8b27" stroke-width="1.5" fill="none"/>
+<path d="M922 230 L960 236" stroke="#ec8b27" stroke-width="1" fill="none"/>
+<rect x="960" y="196" width="194" height="92" rx="8" fill="#080a0e" stroke="#ec8b27"/>
+<text x="972" y="218" class="mono" font-size="11" fill="#5c626d">attention</text>
+<text x="1046" y="218" class="mono" font-size="11" fill="#ece9e2">GQA 16q / 8kv</text>
+<text x="972" y="237" class="mono" font-size="11" fill="#5c626d">hidden</text>
+<text x="1046" y="237" class="mono" font-size="11" fill="#ece9e2">1024</text>
+<text x="972" y="256" class="mono" font-size="11" fill="#5c626d">mlp</text>
+<text x="1046" y="256" class="mono" font-size="11" fill="#ece9e2">SwiGLU 3072</text>
+<text x="972" y="275" class="mono" font-size="11" fill="#5c626d">norm</text>
+<text x="1046" y="275" class="mono" font-size="11" fill="#ece9e2">RMS + QK-norm</text>
+</svg>

@@ -1,0 +1,67 @@
+<div align="center">
+
+<img src="./assets/hero.svg?v=1" width="100%" alt="Hariharan V, Gen AI engineer. I train, fine-tune and ship language models." />
+
+<a href="https://haricane.pages.dev"><img src="./assets/btn-portfolio.svg?v=1" height="56" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/hariharan-v-5b4a87277/"><img src="./assets/btn-linkedin.svg?v=1" height="56" alt="LinkedIn" /></a>&nbsp;<a href="https://huggingface.co/hariharanv04"><img src="./assets/btn-huggingface.svg?v=1" height="56" alt="Hugging Face" /></a>
+
+</div>
+
+<img src="./assets/div-about.svg?v=1" width="100%" alt="01 About" />
+
+### Hi, I'm Hariharan.
+
+- **By day:** I'm a Gen AI developer at ITResonance. I fine-tune LLMs with reinforcement learning (GRPO), build AI agents, and bring generative AI to SAP BTP.
+- **On the side:** I learn by building from first principles. I pretrained my own language model, I build tools for AI coding agents, and I make games and films in three.js.
+- **How I work:** free tiers only, measure before I claim, and every project gets a written design first.
+
+<img src="./assets/div-work.svg?v=1" width="100%" alt="02 Featured work" />
+
+<a href="https://huggingface.co/spaces/hariharanv04/Thuli"><img src="./assets/sheet-thuli.svg?v=1" width="100%" alt="Thuli: an 83M-parameter language model pretrained from scratch on 25.28B tokens" /></a>
+
+<a href="https://forge.hariharanv040304.workers.dev"><img src="./assets/sheet-forge.svg?v=1" width="100%" alt="Forge: interactive 3D LLM architecture visualizer" /></a>
+
+<img src="./assets/sheet-relay.svg?v=1" width="100%" alt="team-relay: MCP relay between AI coding agents across accounts" />
+
+<p align="center">
+  <a href="https://huggingface.co/spaces/hariharanv04/Thuli"><b>Chat with Thuli</b></a> ·
+  <a href="https://huggingface.co/spaces/hariharanv04/Thuli-Base"><b>Thuli-Base (completion)</b></a> ·
+  <a href="https://forge.hariharanv040304.workers.dev"><b>Open Forge</b></a> ·
+  team-relay is private
+</p>
+
+<img src="./assets/div-lab.svg?v=1" width="100%" alt="03 The lab" />
+
+Smaller builds and experiments. Most of my repos are private; the ones you can try are linked.
+
+| Project | What it is | Built with | |
+|:--|:--|:--|:--|
+| **Art of Magic** | Draw a rune to cast a spell. Online 3D PvP arena with spell fusion and room codes. | three.js · Durable Objects | [Play&nbsp;↗](https://art-of-magic.hariharanv040304.workers.dev) |
+| **Library of Silence** | Co-op heist: steal a cursed book from a blind librarian who hunts by sound. | three.js · Rapier · Durable Objects | [Play&nbsp;↗](https://library-of-silence.hariharanv040304.workers.dev) |
+| **media-hand** | Control the Windows desktop with hand gestures: pointer, clicks, joystick scroll. | MediaPipe · Python | private |
+| **robin** | API-key rotation across free, paid and reserve tiers, plus a local OpenAI-compatible gateway. | Python (stdlib) | private |
+| **yggdrasil** | Person-centred chatbot memory on SQLite with situation-aware retrieval. | Python · SQLite | private |
+| **guardian** | Find-and-report website safety checker: free scanners plus an AI review. | Python · LLMs | private |
+| **Three Laws** | Newton's three laws of motion as three photoreal, real-time films. | three.js | private |
+| **mascot** | Animated coding pet that tells you when an AI agent finishes, fails or needs you. | VS Code API · Node | private |
+| **Bridge** | A coding mentor for beginners. | Python | [Code&nbsp;↗](https://github.com/HariharanV04/Bridge) |
+
+<img src="./assets/div-skills.svg?v=1" width="100%" alt="04 Weights" />
+
+<img src="./assets/skills.svg?v=1" width="100%" alt="Skills. Models: pretraining, fine-tuning (SFT), LoRA and QLoRA, RL with GRPO, tokenizers, evals. Agents: tool use, MCP servers, multi-agent, RAG, LLM gateways. Platforms: SAP BTP, Cloudflare Workers, D1 and Durable Objects, Hugging Face, Kaggle and Modal. Vision and 3D: MediaPipe, computer vision, three.js, Canvas and WebGL, motion maths. Languages: Python, PyTorch, JavaScript, TypeScript, SQL." />
+
+<img src="./assets/div-log.svg?v=1" width="100%" alt="05 Training log" />
+
+<a href="./.github/workflows/training-log.yml"><img src="./assets/training-log.svg" width="100%" alt="Contribution activity over the last 12 months" /></a>
+
+<img src="./assets/div-ckpt.svg?v=1" width="100%" alt="06 Checkpoints" />
+
+<img src="./assets/checkpoints.svg?v=1" width="100%" alt="Checkpoints: 2025-04 data analytics, 2025-07 RAG on SAP, 2026-04 agents, 2026-07 pretraining Thuli, 2026-10 agent tools and 3D" />
+
+<div align="center">
+<br />
+
+<a href="https://haricane.pages.dev"><img src="./assets/btn-portfolio.svg?v=1" height="56" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/hariharan-v-5b4a87277/"><img src="./assets/btn-linkedin.svg?v=1" height="56" alt="LinkedIn" /></a>&nbsp;<a href="https://huggingface.co/hariharanv04"><img src="./assets/btn-huggingface.svg?v=1" height="56" alt="Hugging Face" /></a>
+
+<sub>Every drawing on this page is a hand-built SVG generated by <a href="./tools/build.py"><code>tools/build.py</code></a>. No third-party widgets.</sub>
+
+</div>

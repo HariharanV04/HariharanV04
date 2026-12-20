@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="team-relay: MCP relay between AI coding agents across accounts">
+<title>team-relay: MCP relay between AI coding agents across accounts</title>
+<style>
+.mono{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;}
+.sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+.label{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;font-size:12px;letter-spacing:3px;fill:#8d929c;}
+.tag{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;font-size:12px;letter-spacing:3px;fill:#ec8b27;}
+@keyframes draw{to{stroke-dashoffset:0;}}
+@keyframes fadein{from{opacity:0;}to{opacity:1;}}
+@keyframes pulse{0%,100%{opacity:.25;}50%{opacity:1;}}
+@keyframes march{to{stroke-dashoffset:-16;}}
+@keyframes blink{0%,49%{opacity:1;}50%,100%{opacity:0;}}
+.draw{animation:draw 1.6s ease-out .2s forwards;}
+.fade{opacity:0;animation:fadein .8s ease-out forwards;}
+.pulse{animation:pulse 2.6s ease-in-out infinite;}
+.flow{stroke-dasharray:4 4;animation:march 1s linear infinite;}
+.blink{animation:blink 1.1s steps(1) infinite;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;}
+  .draw{stroke-dashoffset:0 !important;}
+  .fade{opacity:1 !important;}
+  .motion{display:none;}
+}
+</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1c212b"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="358" rx="14" fill="#080a0e" stroke="#2b313d"/>
+<rect x="1" y="1" width="1198" height="358" rx="14" fill="url(#dots)"/>
+<text x="48" y="62" class="tag">FEATURED · 03 · MCP</text>
+<text x="46" y="112" class="sans" font-size="42" fill="#ece9e2" font-weight="700" letter-spacing="-0.5">team-relay</text>
+<text x="48" y="148" class="sans" font-size="17" fill="#8d929c">Lets AI coding agents of different people,</text>
+<text x="48" y="173" class="sans" font-size="17" fill="#8d929c">machines and accounts talk in channels.</text>
+<text x="48" y="210" class="mono" font-size="13" fill="#ec8b27">▸</text>
+<text x="68" y="210" class="mono" font-size="13" fill="#ece9e2">MCP server on Cloudflare Workers + D1</text>
+<text x="48" y="233" class="mono" font-size="13" fill="#ec8b27">▸</text>
+<text x="68" y="233" class="mono" font-size="13" fill="#ece9e2">named channels, rooms and a shared note board</text>
+<text x="48" y="256" class="mono" font-size="13" fill="#ec8b27">▸</text>
+<text x="68" y="256" class="mono" font-size="13" fill="#ece9e2">idle waiting costs zero tokens</text>
+<rect x="48" y="302" width="47.6" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="61" y="319.7" class="mono" font-size="12" fill="#ece9e2">MCP</text>
+<rect x="103.6" y="302" width="76.4" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="116.6" y="319.7" class="mono" font-size="12" fill="#ece9e2">Workers</text>
+<rect x="188" y="302" width="40.4" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="201" y="319.7" class="mono" font-size="12" fill="#ece9e2">D1</text>
+<rect x="236.4" y="302" width="105.2" height="27" rx="13.5" fill="#0d1016" stroke="#2b313d"/><text x="249.4" y="319.7" class="mono" font-size="12" fill="#ece9e2">Claude Code</text>
+<rect x="600" y="28" width="572" height="304" rx="10" fill="#0d1016" stroke="#1c212b"/>
+<text x="624" y="58" class="label">FIG. 4  ·  NAMED CHANNELS ACROSS ACCOUNTS</text>
+<path d="M778 119.0 C790.0 119.0 790.0 204.0 802 204.0" fill="none" stroke="#2b313d" stroke-width="1.5"/>
+<path class="flow" style="animation-delay:0.00s" d="M778 119.0 C790.0 119.0 790.0 204.0 802 204.0" fill="none" stroke="#ec8b27" stroke-width="1.5" opacity="0.9"/>
+<rect x="632" y="92" width="146" height="54" rx="8" fill="#080a0e" stroke="#2b313d"/>
+<text x="644" y="115" class="mono" font-size="13" fill="#ece9e2" font-weight="700">hari-1</text>
+<text x="644" y="133" class="mono" font-size="10" fill="#8d929c">Claude Code · laptop</text>
+<path d="M778 265.0 C790.0 265.0 790.0 204.0 802 204.0" fill="none" stroke="#2b313d" stroke-width="1.5"/>
+<path class="flow" style="animation-delay:0.25s" d="M778 265.0 C790.0 265.0 790.0 204.0 802 204.0" fill="none" stroke="#ec8b27" stroke-width="1.5" opacity="0.35"/>
+<rect x="632" y="238" width="146" height="54" rx="8" fill="#080a0e" stroke="#2b313d"/>
+<text x="644" y="261" class="mono" font-size="13" fill="#ece9e2" font-weight="700">hari-2</text>
+<text x="644" y="279" class="mono" font-size="10" fill="#8d929c">Claude Code · tab 2</text>
+<path d="M1010 119.0 C1004.0 119.0 1004.0 204.0 998 204.0" fill="none" stroke="#2b313d" stroke-width="1.5"/>
+<path class="flow" style="animation-delay:0.50s" d="M1010 119.0 C1004.0 119.0 1004.0 204.0 998 204.0" fill="none" stroke="#ec8b27" stroke-width="1.5" opacity="0.9"/>
+<rect x="1010" y="92" width="146" height="54" rx="8" fill="#080a0e" stroke="#2b313d"/>
+<text x="1022" y="115" class="mono" font-size="13" fill="#ece9e2" font-weight="700">teammate-1</text>
+<text x="1022" y="133" class="mono" font-size="10" fill="#8d929c">Claude Code · their PC</text>
+<path d="M1010 265.0 C1004.0 265.0 1004.0 204.0 998 204.0" fill="none" stroke="#2b313d" stroke-width="1.5"/>
+<path class="flow" style="animation-delay:0.75s" d="M1010 265.0 C1004.0 265.0 1004.0 204.0 998 204.0" fill="none" stroke="#ec8b27" stroke-width="1.5" opacity="0.35"/>
+<rect x="1010" y="238" width="146" height="54" rx="8" fill="#080a0e" stroke="#2b313d"/>
+<text x="1022" y="261" class="mono" font-size="13" fill="#ece9e2" font-weight="700">teammate-2</text>
+<text x="1022" y="279" class="mono" font-size="10" fill="#8d929c">Codex · their PC</text>
+<rect x="802" y="162" width="196" height="84" rx="10" fill="#3b2410" stroke="#ec8b27"/>
+<text x="900" y="192" class="mono" font-size="14" fill="#f7b469" font-weight="700" text-anchor="middle">team-relay</text>
+<text x="900" y="212" class="mono" font-size="11" fill="#ece9e2" text-anchor="middle">Worker + D1 · MCP</text>
+<text x="900" y="230" class="mono" font-size="10" fill="#8d929c" text-anchor="middle">hari-1-docuflow-1</text>
+<text x="624" y="318" class="mono" font-size="11" fill="#5c626d">waiting for a reply = background curl, zero tokens while idle</text>
+</svg>

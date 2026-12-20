@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Hariharan V, Gen AI engineer. I train, fine-tune and ship language models.">
+<title>Hariharan V, Gen AI engineer. I train, fine-tune and ship language models.</title>
+<style>
+.mono{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;}
+.sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+.label{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;font-size:12px;letter-spacing:3px;fill:#8d929c;}
+.tag{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace;font-size:12px;letter-spacing:3px;fill:#ec8b27;}
+@keyframes draw{to{stroke-dashoffset:0;}}
+@keyframes fadein{from{opacity:0;}to{opacity:1;}}
+@keyframes pulse{0%,100%{opacity:.25;}50%{opacity:1;}}
+@keyframes march{to{stroke-dashoffset:-16;}}
+@keyframes blink{0%,49%{opacity:1;}50%,100%{opacity:0;}}
+.draw{animation:draw 1.6s ease-out .2s forwards;}
+.fade{opacity:0;animation:fadein .8s ease-out forwards;}
+.pulse{animation:pulse 2.6s ease-in-out infinite;}
+.flow{stroke-dasharray:4 4;animation:march 1s linear infinite;}
+.blink{animation:blink 1.1s steps(1) infinite;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;}
+  .draw{stroke-dashoffset:0 !important;}
+  .fade{opacity:1 !important;}
+  .motion{display:none;}
+}
+</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1c212b"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="458" rx="14" fill="#080a0e" stroke="#2b313d"/>
+<rect x="1" y="1" width="1198" height="458" rx="14" fill="url(#dots)"/>
+<circle cx="68" cy="74" r="4" fill="#ec8b27" class="pulse"/>
+<text x="82" y="78" class="label">MODEL CARD  ·  hariharanv04  ·  rev 2026.12</text>
+<text x="61" y="166" class="sans" font-size="74" fill="#ece9e2" font-weight="700" letter-spacing="-1.5">Hariharan V</text>
+<text x="64" y="214" class="sans" font-size="25" fill="#ec8b27" font-weight="600">Gen AI engineer.</text>
+<text x="64" y="246" class="sans" font-size="22" fill="#8d929c">I train, fine-tune and ship language models.</text>
+<g class="fade" style="animation-delay:0.50s"><text x="64" y="298" class="mono" font-size="14" fill="#5c626d">role</text><text x="140" y="298" class="mono" font-size="14" fill="#ece9e2">Gen AI developer @ ITResonance</text></g>
+<g class="fade" style="animation-delay:0.62s"><text x="64" y="324" class="mono" font-size="14" fill="#5c626d">focus</text><text x="140" y="324" class="mono" font-size="14" fill="#ece9e2">pretraining · fine-tuning (SFT, GRPO) · agents</text></g>
+<g class="fade" style="animation-delay:0.74s"><text x="64" y="350" class="mono" font-size="14" fill="#5c626d">stack</text><text x="140" y="350" class="mono" font-size="14" fill="#ece9e2">Python · PyTorch · SAP BTP · Cloudflare</text></g>
+<g class="fade" style="animation-delay:0.86s"><text x="64" y="376" class="mono" font-size="14" fill="#5c626d">based</text><text x="140" y="376" class="mono" font-size="14" fill="#ece9e2">Chennai, India</text></g>
+<text x="640" y="96" class="label">FIG. 1  ·  ATTENTION FROM THE NEXT TOKEN</text>
+<path d="M640 108H1140" stroke="#2b313d" stroke-width="1"/>
+<path d="M1137 314 Q896.75 27.725 656.5 314" fill="none" stroke="#ec8b27" stroke-width="1.96" stroke-linecap="round" opacity="0.36"/>
+<path class="motion pulse" style="animation-delay:0.00s" d="M1137 314 Q896.75 27.725 656.5 314" fill="none" stroke="#f7b469" stroke-width="1.96" stroke-linecap="round" opacity="0"/>
+<path d="M1137 314 Q928.25 62.375 719.5 314" fill="none" stroke="#ec8b27" stroke-width="4.04" stroke-linecap="round" opacity="0.75"/>
+<path class="motion pulse" style="animation-delay:0.35s" d="M1137 314 Q928.25 62.375 719.5 314" fill="none" stroke="#f7b469" stroke-width="4.04" stroke-linecap="round" opacity="0"/>
+<text x="928.25" y="182.188" class="mono" font-size="11" fill="#8d929c" text-anchor="middle">0.95</text>
+<path d="M1137 314 Q968.75 106.925 800.5 314" fill="none" stroke="#ec8b27" stroke-width="2.44" stroke-linecap="round" opacity="0.45"/>
+<path class="motion pulse" style="animation-delay:0.70s" d="M1137 314 Q968.75 106.925 800.5 314" fill="none" stroke="#f7b469" stroke-width="2.44" stroke-linecap="round" opacity="0"/>
+<path d="M1137 314 Q1011.5 153.95 886 314" fill="none" stroke="#ec8b27" stroke-width="3.72" stroke-linecap="round" opacity="0.69"/>
+<path class="motion pulse" style="animation-delay:1.05s" d="M1137 314 Q1011.5 153.95 886 314" fill="none" stroke="#f7b469" stroke-width="3.72" stroke-linecap="round" opacity="0"/>
+<text x="1011.5" y="227.975" class="mono" font-size="11" fill="#8d929c" text-anchor="middle">0.85</text>
+<path d="M1137 314 Q1052 198.5 967 314" fill="none" stroke="#ec8b27" stroke-width="1.80" stroke-linecap="round" opacity="0.33"/>
+<path class="motion pulse" style="animation-delay:1.40s" d="M1137 314 Q1052 198.5 967 314" fill="none" stroke="#f7b469" stroke-width="1.80" stroke-linecap="round" opacity="0"/>
+<path d="M1137 314 Q1094.75 245.525 1052.5 314" fill="none" stroke="#ec8b27" stroke-width="3.24" stroke-linecap="round" opacity="0.60"/>
+<path class="motion pulse" style="animation-delay:1.75s" d="M1137 314 Q1094.75 245.525 1052.5 314" fill="none" stroke="#f7b469" stroke-width="3.24" stroke-linecap="round" opacity="0"/>
+<rect x="640" y="318" width="33" height="34" rx="7" fill="#0d1016" stroke="#2b313d"/>
+<text x="656.5" y="340" class="mono" font-size="15" fill="#ece9e2" text-anchor="middle">I</text>
+<rect x="685" y="318" width="69" height="34" rx="7" fill="#0d1016" stroke="#ec8b27"/>
+<text x="719.5" y="340" class="mono" font-size="15" fill="#ece9e2" text-anchor="middle">train</text>
+<rect x="766" y="318" width="69" height="34" rx="7" fill="#0d1016" stroke="#2b313d"/>
+<text x="800.5" y="340" class="mono" font-size="15" fill="#ece9e2" text-anchor="middle">small</text>
+<rect x="847" y="318" width="78" height="34" rx="7" fill="#0d1016" stroke="#ec8b27"/>
+<text x="886" y="340" class="mono" font-size="15" fill="#ece9e2" text-anchor="middle">models</text>
+<rect x="937" y="318" width="60" height="34" rx="7" fill="#0d1016" stroke="#2b313d"/>
+<text x="967" y="340" class="mono" font-size="15" fill="#ece9e2" text-anchor="middle">from</text>
+<rect x="1009" y="318" width="87" height="34" rx="7" fill="#0d1016" stroke="#2b313d"/>
+<text x="1052.5" y="340" class="mono" font-size="15" fill="#ece9e2" text-anchor="middle">scratch</text>
+<rect x="1108" y="318" width="58" height="34" rx="7" fill="#3b2410" stroke="#ec8b27"/>
+<rect class="blink" x="1132" y="327" width="10" height="16" fill="#ec8b27"/>
+<text x="640" y="380" class="mono" font-size="12" fill="#5c626d">q = next token  ·  stroke width = attention weight</text>
+<path d="M64 420H1136" stroke="#2b313d" stroke-width="1"/>
+<path class="draw" d="M64 420H1136" stroke="#ec8b27" stroke-width="1.5" stroke-dasharray="1072" stroke-dashoffset="1072"/>
+<circle cx="64" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="64" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="start" letter-spacing="2">DATA</text>
+<circle cx="242.667" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="242.667" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="middle" letter-spacing="2">TOKENIZER</text>
+<circle cx="421.333" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="421.333" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="middle" letter-spacing="2">PRETRAIN</text>
+<circle cx="600" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="600" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="middle" letter-spacing="2">FINE-TUNE</text>
+<circle cx="778.667" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="778.667" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="middle" letter-spacing="2">EVAL</text>
+<circle cx="957.333" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="957.333" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="middle" letter-spacing="2">AGENT</text>
+<circle cx="1136" cy="420" r="4.5" fill="#080a0e" stroke="#ec8b27" stroke-width="1.5"/>
+<text x="1136" y="406" class="mono" font-size="11" fill="#8d929c" text-anchor="end" letter-spacing="2">SHIP</text>
+<circle class="motion" r="3" fill="#f7b469" cx="64" cy="420"><animate attributeName="cx" from="64" to="1136" dur="7s" repeatCount="indefinite"/></circle>
+</svg>
