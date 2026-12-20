@@ -31,19 +31,16 @@
 
 <img src="./assets/div-lab.svg?v=1" width="100%" alt="03 The lab" />
 
-Smaller builds and experiments. Most of my repos are private; the ones you can try are linked.
+Smaller builds and experiments. Most of these repos are private.
 
 | Project | What it is | Built with | |
 |:--|:--|:--|:--|
-| **Art of Magic** | Draw a rune to cast a spell. Online 3D PvP arena with spell fusion and room codes. | three.js · Durable Objects | [Play&nbsp;↗](https://art-of-magic.hariharanv040304.workers.dev) |
-| **Library of Silence** | Co-op heist: steal a cursed book from a blind librarian who hunts by sound. | three.js · Rapier · Durable Objects | [Play&nbsp;↗](https://library-of-silence.hariharanv040304.workers.dev) |
 | **media-hand** | Control the Windows desktop with hand gestures: pointer, clicks, joystick scroll. | MediaPipe · Python | private |
 | **robin** | API-key rotation across free, paid and reserve tiers, plus a local OpenAI-compatible gateway. | Python (stdlib) | private |
 | **yggdrasil** | Person-centred chatbot memory on SQLite with situation-aware retrieval. | Python · SQLite | private |
 | **guardian** | Find-and-report website safety checker: free scanners plus an AI review. | Python · LLMs | private |
 | **Three Laws** | Newton's three laws of motion as three photoreal, real-time films. | three.js | private |
 | **mascot** | Animated coding pet that tells you when an AI agent finishes, fails or needs you. | VS Code API · Node | private |
-| **Bridge** | A coding mentor for beginners. | Python | [Code&nbsp;↗](https://github.com/HariharanV04/Bridge) |
 
 <img src="./assets/div-skills.svg?v=1" width="100%" alt="04 Weights" />
 
