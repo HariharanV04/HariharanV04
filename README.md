@@ -10,7 +10,7 @@
 
 ### Hi, I'm Hariharan.
 
-- **By day:** I'm a Gen AI developer at ITResonance. I fine-tune LLMs with reinforcement learning (GRPO), build AI agents, and bring generative AI to SAP BTP.
+- **By day:** I'm a Gen AI Engineer at ITResonance. I fine-tune LLMs with reinforcement learning (GRPO), build AI agents, and bring generative AI to SAP BTP.
 - **On the side:** I learn by building from first principles. I pretrained my own language model, I build tools for AI coding agents, and I make physics films in three.js.
 - **How I work:** free tiers only, measure before I claim, and every project gets a written design first.
 
