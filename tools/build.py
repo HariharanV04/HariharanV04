@@ -461,7 +461,7 @@ CHECKPOINTS = [
     ("2025-07", "ckpt-1", "RAG on SAP", ["burnout-risk RAG,", "first MCP server"]),
     ("2026-04", "ckpt-2", "Agents", ["model routing, serverless", "GPUs, red-team agents"]),
     ("2026-07", "ckpt-3", "Pretraining", ["Thuli: 83M model,", "25B tokens, from scratch"]),
-    ("2026-10", "ckpt-4", "Agent tools · 3D", ["Forge, team-relay,", "three.js games"]),
+    ("2026-10", "ckpt-4", "Agent tools · 3D", ["Forge 3D visualizer,", "team-relay MCP"]),
 ]
 
 

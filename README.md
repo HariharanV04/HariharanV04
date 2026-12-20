@@ -11,7 +11,7 @@
 ### Hi, I'm Hariharan.
 
 - **By day:** I'm a Gen AI developer at ITResonance. I fine-tune LLMs with reinforcement learning (GRPO), build AI agents, and bring generative AI to SAP BTP.
-- **On the side:** I learn by building from first principles. I pretrained my own language model, I build tools for AI coding agents, and I make games and films in three.js.
+- **On the side:** I learn by building from first principles. I pretrained my own language model, I build tools for AI coding agents, and I make physics films in three.js.
 - **How I work:** free tiers only, measure before I claim, and every project gets a written design first.
 
 <img src="./assets/div-work.svg?v=1" width="100%" alt="02 Featured work" />
@@ -52,7 +52,7 @@ Smaller builds and experiments. Most of these repos are private.
 
 <img src="./assets/div-ckpt.svg?v=1" width="100%" alt="06 Checkpoints" />
 
-<img src="./assets/checkpoints.svg?v=1" width="100%" alt="Checkpoints: 2025-04 data analytics, 2025-07 RAG on SAP, 2026-04 agents, 2026-07 pretraining Thuli, 2026-10 agent tools and 3D" />
+<img src="./assets/checkpoints.svg?v=2" width="100%" alt="Checkpoints: 2025-04 data analytics, 2025-07 RAG on SAP, 2026-04 agents, 2026-07 pretraining Thuli, 2026-10 agent tools and 3D" />
 
 <div align="center">
 <br />
